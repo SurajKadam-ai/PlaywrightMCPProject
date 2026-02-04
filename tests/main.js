@@ -1,5 +1,5 @@
 //Import the student class for testing
-const Student = require('../student');
+const Student = require('../tests/student.js');
 
 //Create an object of the Student class
 const student = new Student('Alice', 20, 'A');

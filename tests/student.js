@@ -1,5 +1,5 @@
 //Import the Person class from the main codebase
-const Person = require('../person');
+const Person = require('../tests/person.js');
 //Define the Student class that extends Person
 class Student extends Person {
     constructor(name, age, garde) {
